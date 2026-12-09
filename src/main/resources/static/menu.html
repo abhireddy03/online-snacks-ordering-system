@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu | Snacks Cafe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><span class="brand">☕ Snacks Cafe</span><div class="links"><a href="menu.html">Menu</a><a href="cart.html">Cart <span class="badge" id="count">0</span></a><a href="#" onclick="logout()">Logout</a></div></nav>
+<header class="hero"><h1>Fresh snacks, made to order</h1><p>Pick your favourites and order in seconds.</p></header>
+<input class="search" id="search" placeholder="🔍 Search snacks..." oninput="showMenu()">
+<main class="grid" id="menu"></main>
+<script src="app.js"></script>
+</body>
+</html>

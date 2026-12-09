@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | Snacks Cafe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box"><h1>Create account</h1>
+<form onsubmit="register(event)">
+<input id="name" placeholder="Full name" required>
+<input id="email" type="email" placeholder="Email" required>
+<input id="password" type="password" placeholder="Password" minlength="4" required>
+<input id="phone" type="tel" placeholder="10-digit phone number" pattern="[0-9]{10}" required>
+<button>Register</button></form>
+<p>Already registered? <a href="login.html">Login</a></p></div>
+<script src="app.js"></script>
+</body>
+</html>

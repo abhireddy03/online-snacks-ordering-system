@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cart | Snacks Cafe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><span class="brand">☕ Snacks Cafe</span><div class="links"><a href="menu.html">Menu</a><a href="cart.html">Cart <span class="badge" id="count">0</span></a><a href="#" onclick="logout()">Logout</a></div></nav>
+<div class="box wide"><h1>Your cart</h1><div id="items"></div><p class="total" id="total"></p>
+<button id="order" onclick="orderNow()">Order now</button><a href="menu.html">← Back to menu</a></div>
+<script src="app.js"></script>
+</body>
+</html>
